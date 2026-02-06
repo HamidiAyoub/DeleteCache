@@ -1,0 +1,2 @@
+# DeleteCache
+For more speed 
