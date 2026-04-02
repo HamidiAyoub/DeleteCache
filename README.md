@@ -2,7 +2,7 @@
 For more speed : ⚡ Boost Your PC Performance Instantly with DeleteCache!
 Is your computer feeling sluggish? Are your browsers dragging their feet? It’s time to clear the digital clutter and reclaim your speed.
 
-Introducing DeleteCache — the ultimate one-click solution to refresh your system! 🚀
+Introducing DeleteCache, the ultimate one-click solution to refresh your system! 🚀
 
 🚀 Why DeleteCache?
 As we use our computers, hidden files and "cache" build up, eating away at your RAM and slowing down your experience. DeleteCache sweeps away the junk in seconds, making your PC:
