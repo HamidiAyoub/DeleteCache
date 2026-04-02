@@ -33,7 +33,8 @@ Privacy Protection: Keeping your personal data away from prying eyes.
 
 Data Integrity: Your files, secured and private.
 
-All times OpenMyDevice grow and create new tools, the goal is give to you a hiegh security level and protect your privacy.    
+All times OpenMyDevice grow and create new tools, the goal is give to you a hiegh security level and protect your privacy. 
+https://www.openmydeviceapp.fr
 
 🎁 A Gift to Our Community
 This tool is 100% free for everyone, especially for our dedicated OpenMyDevice Community. We believe everyone deserves a fast and secure digital life.
@@ -44,3 +45,4 @@ After installation, you will find a shortcut on your Desktop. For the fastest ex
 Questions? Feedback? We are here for you! If you need any assistance or have questions about our security suite, don't hesitate to reach out to our team.
 
 [Download DeleteCache Now – Experience the Fluidity] 📥
+https://www.openmydeviceapp.fr
