@@ -25,13 +25,15 @@ Opera & Opera GX 🔴
 Mozilla Firefox 🔥
 
 🛡️ Part of the OpenMyDevice Ecosystem
-DeleteCache is a proud feature of the OpenMyDevice parent application—your all-in-one fortress for digital safety. While DeleteCache handles performance, OpenMyDevice ensures:
+DeleteCache is a proud feature of the OpenMyDevice parent application your all-in-one fortress for digital safety. While DeleteCache handles performance, OpenMyDevice ensures:
 
 Double Authentication (2FA): Hardened security for your workstation.
 
 Privacy Protection: Keeping your personal data away from prying eyes.
 
 Data Integrity: Your files, secured and private.
+
+All times OpenMyDevice grow and create new tools, the goal is give to you a hiegh security level and protect your privacy.    
 
 🎁 A Gift to Our Community
 This tool is 100% free for everyone, especially for our dedicated OpenMyDevice Community. We believe everyone deserves a fast and secure digital life.
